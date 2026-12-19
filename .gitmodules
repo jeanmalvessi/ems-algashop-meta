@@ -46,3 +46,7 @@
 	path = apps/admin
 	url = https://github.com/jeanmalvessi/ems-algashop-admin.git
 	branch = main
+[submodule "microservices/ems-algahop-notifications"]
+	path = microservices/ems-algahop-notifications
+	url = https://github.com/jeanmalvessi/ems-algashop-notifications.git
+	branch = main
